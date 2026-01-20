@@ -8,7 +8,7 @@ Hi, I'm Eugene! 👋
 <hr/>
 
 ## 👨‍💻 About Me
-6,6+ years experience in programming, 5,6+ years experience on real projects. Worked both in start-ups and in a large companies. I have mentored and trained others and was a team leader on several projects.
+7+ years experience in programming, 6+ years experience on real projects. Worked both in start-ups and in a large companies. I have mentored and trained others and was a team leader on several projects.
 
 <hr/>
 
