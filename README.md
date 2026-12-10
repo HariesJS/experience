@@ -1,57 +1,10 @@
-Hi, I'm Eugene! 👋
-======================================================================================================================================
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/hero-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="100%" alt="Eugene Chepurnoy, full stack developer. React, Next.js, React Native, Node.js. I build fast, carefully crafted products for web, iOS and Android, for young start-ups and large companies."></picture></p>
 
-#### Full Stack Developer | ReactJS, NextJS, React Native, NodeJS
+<!-- The four links below must stay on one line: a space between them breaks the row -->
+<p><a href="https://t.me/evg_9"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/telegram-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/telegram-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/telegram-dark.svg"><img src="./assets/telegram-light.svg" width="25%" alt="Telegram: @evg_9"></picture></a><a href="mailto:lofmty@gmail.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/email-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/email-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/email-dark.svg"><img src="./assets/email-light.svg" width="25%" alt="Email: lofmty@gmail.com"></picture></a><a href="https://evgeniy-chepurnoy.tech"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/portfolio-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/portfolio-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.svg"><img src="./assets/portfolio-light.svg" width="25%" alt="Portfolio: evgeniy-chepurnoy.tech"></picture></a><a href="https://www.linkedin.com/in/evgeniy-chepurnoy/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/linkedin-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/linkedin-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.svg"><img src="./assets/linkedin-light.svg" width="25%" alt="LinkedIn: in/evgeniy-chepurnoy"></picture></a></p>
 
-![hariesjs's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hariesjs&theme=react&show_icons=true&hide_border=true&layout=compact)
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/about-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/about-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg"><img src="./assets/about-light.svg" width="100%" alt="8+ years programming, 6+ years on real projects. Team lead on several projects. Mentored and trained others. Code review and candidate interviews. Payments in web and mobile apps. MVPs from test to production."></picture></p>
 
-<hr/>
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/toolkit-dark-mobile.svg"><source media="(max-width: 600px)" srcset="./assets/toolkit-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/toolkit-dark.svg"><img src="./assets/toolkit-light.svg" width="100%" alt="Interface: React, Next.js, React Native, Remix, Redux, TypeScript, JavaScript, HTML, CSS. API: Node.js, GraphQL, Apollo, Firebase. Payments: Stripe, Solidity. Production: AWS, Docker, Git, GitLab, Bitbucket, Jest, Postman. Workspace: Figma, Photoshop, Notion, VS Code, WebStorm, Android Studio, macOS, Windows, Linux."></picture></p>
 
-## 👨‍💻 About Me
-8+ years experience in programming, 6+ years experience on real projects. Worked both in start-ups and in a large companies. I have mentored and trained others and was a team leader on several projects.
-
-<hr/>
-
-I have extensive experience in the team, both small and large teams. Code review, interviews of candidates, mentoring, connecting payment systems to web and mobile applications, a successful publication in a test and production environment for MVP.
-
-I’m open to new opportunities and collaborative teamwork.
-
-<div align="left">
-   <a href="mailto:lofmty@gmail.com" target="_blank" >
-     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://t.me/evg_9" target="_blank" >
-     <img src="https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
-  <a href="https://hariesjs.github.io/web-portfolio" target="_blank" >
-     <img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=react&logoColor=white" />
-  </a>
-</div>
-
-<hr/>
-
-## 🛠️ Skills
-
-
-<p align="left">
-   <a href="https://skillicons.dev">
-   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,redux,graphql,apollo,solidity,git,firebase,aws,stripe" />
-  </a>
-</p>
-<p align="left">
-   <a href="https://skillicons.dev">
-   <img src="https://skillicons.dev/icons?i=remix,jest,postman,notion,figma,ps,vscode,webstorm,androidstudio,docker,gitlab,bitbucket" />
-  </a>
-</p>
-<p align="left">
-   <a href="https://skillicons.dev">
-   <img src="https://skillicons.dev/icons?i=windows,apple,linux" />
-  </a>
-</p>
-
-<hr/>
-
-### 📱Socials
-
-<p align="left"> <a href="https://www.linkedin.com/in/evgeniy-chepurnoy/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linkedin" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedins.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedins.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a>
- <a href="https://t.me/evg_9" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Telegram_logo.svg/2048px-Telegram_logo.svg.png" /> <source media="(prefers-color-scheme: light)" /> <img width="32" height="32" alt="Telegram" title="Telegram" /> </p>
+I’m open to new opportunities and collaborative teamwork. The fastest way to reach me is [Telegram](https://t.me/evg_9) or [email](mailto:lofmty@gmail.com).
